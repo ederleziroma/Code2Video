@@ -1,7 +1,7 @@
 # Code2Video: 通过代码生成视频
 
 <p align="right">
-  <a href="./README.md">English</a> | <b>简体中文</b>
+  <a href="./README.md">English</a> | <b>简体中文</b> | <a href="./README.es.md">Español</a>
 </p>
 
 <p align="center">
